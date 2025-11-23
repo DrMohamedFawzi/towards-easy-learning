@@ -1,0 +1,24 @@
+
+1. Team Members:
+	•	ملاك أشرف أبو شمالة – 220220860
+	•	أمل عمار محمد أبو سمعان – 220221652
+	•	سجى سعيد جميل الشخريت  – 220220889
+	•	سحر محمد خليل دبور – 220211779 
+
+2. Project Title:
+EduConnect Gaza – Smart Offline Education Platform
+Our project is mainly a service, but it also provides some features like offline digital products (e-books and video lessons).
+
+3. Problem:
+Education in Gaza faces many difficulties because of unstable electricity and weak internet connection. Students often cannot attend their online classes on time or access learning resources like books, videos, or assignments. This creates big learning gaps and frustration for both students and teachers. There is also a lack of educational platforms designed especially for the Gaza context.
+
+4. Benefits:
+Our idea will make education easier and more flexible for students. The platform allows downloading lessons, videos, and books when internet is available, and then using them offline at any time. It gives reminders about classes and deadlines, provides study tips, and supports both Arabic and English languages. By using this solution, students can continue their learning without being stopped by electricity or internet problems.
+
+5. Special Characteristics:
+	•	Works both online and offline, with automatic saving of materials.
+	•	Tailored to the Gaza situation (electricity and internet shortage).
+	•	Simple, user-friendly mobile application.
+	•	Supports Arabic and English interfaces.
+	•	Includes a file-sharing option between students without internet, using Bluetooth or Wi-Fi Direct.
+	•	Provides local content and resources suitable for Gaza students, not just general materials
